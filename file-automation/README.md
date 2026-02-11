@@ -15,6 +15,32 @@ and moves unknown files into a backup directory.
 - shutil
 - logging
 
+## 📸 Screenshots
+
+### Before Running Script
+![Before](demo/before.png)
+
+---
+
+### After Organizing Files
+![Organized](demo/02_after_organised.png)
+
+---
+
+### Images Folder
+![Images](demo/03_organised_image.png)
+
+---
+
+### Backup Folder (Unrecognized Files)
+![Backup](demo/04_backup_files.png)
+
+
+## 🎥 Project Demo
+
+[![Watch Demo](https://img.shields.io/badge/Watch-Demo-red?style=for-the-badge&logo=youtube)](https://youtu.be/MOb9ykJJmBA)
+
+
 ```markdown
 ## How to Run
 
